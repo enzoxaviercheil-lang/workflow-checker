@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta charset="UTF-8" />
+    <title>AEM Lock Checker</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h3>AEM Workflow Lock Checker</h3>
+
+      <input id="urlInput" placeholder="Paste Samsung URL or content path" />
+
+      <button id="checkBtn">Check Status</button>
+
+      <div id="result">Waiting input...</div>
+
+      <hr />
+
+      <h3>Bulk check</h3>
+
+      <textarea
+        id="bulkInput"
+        placeholder="Cole várias URLs ou paths (1 por linha)"
+      ></textarea>
+
+      <button id="bulkBtn">Check Bulk</button>
+
+      <div id="bulkResult"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
